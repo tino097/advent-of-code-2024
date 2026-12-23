@@ -2,3 +2,6 @@
 .env
 
 .vscode/*
+
+# Advent of Code asks people not to share puzzle inputs
+/inputs/
